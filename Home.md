@@ -1,1 +1,1 @@
-Welcome to the Emacs_Config wiki!
+Welcome to the Emacs Config wiki!
